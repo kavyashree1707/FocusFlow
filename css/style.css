@@ -1,0 +1,54 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F8F9FA;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.btn-primary {
+  background-color: #6C63FF;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #574fd6;
+}
+
+.navbar-brand {
+  color: #6C63FF !important;
+}
+
+/* dark mode */
+/* Smooth transition */
+body, .card, .navbar {
+  transition: all 0.3s ease;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+body.dark-mode .card {
+  background-color: #1E1E1E;
+  color: #ffffff;
+}
+
+body.dark-mode .navbar {
+  background-color: #1E1E1E !important;
+}
+
+body.dark-mode .list-group-item {
+  background-color: #1E1E1E;
+  color: #ffffff;
+  border-color: #2c2c2c;
+}
+
+body.dark-mode .text-muted {
+  color: #bbbbbb !important;
+}
